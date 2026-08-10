@@ -1,0 +1,1055 @@
+/* =========================================================
+   RESPONSIVE CSS
+   MI MATHLA'UL ANWAR CIBEDIL
+   ---------------------------------------------------------
+   File ini khusus untuk tampilan Tablet & Mobile
+   ========================================================= */
+
+/* =========================================================
+   TABLET
+   1100px ke bawah
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  /* -----------------------------------------------------
+       NAVBAR
+    ----------------------------------------------------- */
+
+  .navbar {
+    gap: 15px;
+  }
+
+  .nav-menu {
+    gap: 2px;
+  }
+
+  .nav-menu > li > a {
+    padding: 10px 7px;
+    font-size: 13px;
+  }
+
+  .btn-download {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  /* -----------------------------------------------------
+       STATISTIK
+    ----------------------------------------------------- */
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* -----------------------------------------------------
+       WHY US
+    ----------------------------------------------------- */
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* -----------------------------------------------------
+       FASILITAS
+    ----------------------------------------------------- */
+
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* -----------------------------------------------------
+       FOOTER
+    ----------------------------------------------------- */
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================================================
+   TABLET / MOBILE
+   850px ke bawah
+   ========================================================= */
+
+@media (max-width: 850px) {
+  /* -----------------------------------------------------
+       TOP BAR
+    ----------------------------------------------------- */
+
+  .top-bar-content {
+    justify-content: center;
+    gap: 10px 20px;
+  }
+
+  /* -----------------------------------------------------
+       NAVBAR
+    ----------------------------------------------------- */
+
+  .navbar {
+    min-height: 72px;
+  }
+
+  /*
+       Tombol hamburger
+       */
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  /*
+       Menu utama
+       */
+
+  .nav-wrapper {
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    display: block;
+
+    padding: 15px;
+
+    background: var(--white);
+
+    border-top: 1px solid var(--border);
+
+    box-shadow: var(--shadow);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition: var(--transition);
+  }
+
+  /*
+       Menu ketika aktif
+       */
+
+  .nav-wrapper.active {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+  }
+
+  /*
+       List menu
+       */
+
+  .nav-menu {
+    display: block;
+
+    width: 100%;
+  }
+
+  .nav-menu > li {
+    width: 100%;
+
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-menu > li:last-child {
+    border-bottom: none;
+  }
+
+  .nav-menu > li > a {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 8px;
+
+    font-size: 14px;
+  }
+
+  /* -----------------------------------------------------
+       DROPDOWN MOBILE
+    ----------------------------------------------------- */
+
+  .dropdown-menu {
+    position: static;
+
+    width: 100%;
+
+    display: none;
+
+    padding: 0;
+
+    background: var(--light);
+
+    border: none;
+
+    border-radius: 0;
+
+    box-shadow: none;
+
+    opacity: 1;
+    visibility: visible;
+
+    transform: none;
+  }
+
+  /*
+       Jangan aktif hanya karena hover.
+       Pada HP dropdown dibuka melalui JavaScript.
+       */
+
+  .dropdown:hover .dropdown-menu {
+    display: none;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-menu li {
+    width: 100%;
+  }
+
+  .dropdown-menu li a {
+    display: block;
+
+    padding: 12px 20px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid var(--border);
+  }
+
+  .dropdown-menu li:last-child a {
+    border-bottom: none;
+  }
+
+  /* -----------------------------------------------------
+       DOWNLOAD BUTTON
+    ----------------------------------------------------- */
+
+  .nav-button {
+    margin-top: 15px;
+  }
+
+  .btn-download {
+    width: 100%;
+
+    padding: 12px 18px;
+
+    justify-content: center;
+  }
+
+  /* -----------------------------------------------------
+       HERO
+    ----------------------------------------------------- */
+
+  .hero {
+    min-height: 80vh;
+  }
+
+  .hero-content {
+    padding: 70px 0;
+  }
+
+  .hero-logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .hero-subtitle {
+    font-size: 12px;
+
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  /* -----------------------------------------------------
+       SAMBUTAN
+    ----------------------------------------------------- */
+
+  /*
+       Karena sambutan-wrapper menggunakan GRID,
+       bukan flexbox.
+       */
+
+  .sambutan-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+
+    text-align: center;
+  }
+
+  .sambutan-image {
+    max-width: 400px;
+
+    margin: 0 auto;
+  }
+
+  .sambutan-image img {
+    width: 230px;
+
+    height: auto;
+
+    margin: 0 auto;
+  }
+
+  .sambutan-content {
+    text-align: left;
+  }
+
+  .sambutan-content p {
+    text-align: left;
+  }
+
+  /* -----------------------------------------------------
+       SEJARAH
+    ----------------------------------------------------- */
+
+  .sejarah-wrapper {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+
+    text-align: center;
+  }
+
+  .sejarah-image {
+    text-align: center;
+  }
+
+  .sejarah-image img {
+    margin: 0 auto;
+  }
+
+  .sejarah-content {
+    text-align: left;
+  }
+
+  .sejarah-content p {
+    text-align: left;
+  }
+
+  /* -----------------------------------------------------
+       VISI MISI
+    ----------------------------------------------------- */
+
+  .visi-grid {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+  }
+
+  .visi-card {
+    padding: 30px;
+  }
+
+  /* -----------------------------------------------------
+       STRUKTUR
+    ----------------------------------------------------- */
+
+  .struktur-card {
+    padding: 18px;
+  }
+
+  /* -----------------------------------------------------
+       LIGHTBOX
+    ----------------------------------------------------- */
+
+  .lightbox {
+    padding: 20px;
+  }
+
+  .lightbox img {
+    max-width: 95%;
+
+    max-height: 85vh;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   600px ke bawah
+   ========================================================= */
+
+@media (max-width: 600px) {
+  /* -----------------------------------------------------
+       CONTAINER
+    ----------------------------------------------------- */
+
+  .container {
+    width: 92%;
+  }
+
+  /* -----------------------------------------------------
+       TOP BAR
+    ----------------------------------------------------- */
+
+  .top-bar {
+    display: none;
+  }
+
+  /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+  .logo {
+    gap: 9px;
+  }
+
+  .logo img {
+    width: 47px;
+    height: 47px;
+  }
+
+  .logo-text h2 {
+    font-size: 15px;
+  }
+
+  .logo-text span {
+    font-size: 11px;
+  }
+
+  /* -----------------------------------------------------
+       SECTION
+    ----------------------------------------------------- */
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+
+  .section-title h2 {
+    font-size: 28px;
+
+    line-height: 1.3;
+  }
+
+  .section-title p {
+    font-size: 13px;
+  }
+
+  /* -----------------------------------------------------
+       HERO
+    ----------------------------------------------------- */
+
+  .hero {
+    min-height: 78vh;
+  }
+
+  .hero-content {
+    padding: 60px 0;
+  }
+
+  .hero-logo {
+    width: 85px;
+    height: 85px;
+
+    margin-bottom: 18px;
+  }
+
+  .hero-subtitle {
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+  }
+
+  /* -----------------------------------------------------
+       HERO BUTTON
+    ----------------------------------------------------- */
+
+  .hero-buttons {
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+
+    max-width: 280px;
+  }
+
+  /* -----------------------------------------------------
+       RUNNING NEWS
+    ----------------------------------------------------- */
+
+  .info-label {
+    padding: 12px 15px;
+
+    font-size: 11px;
+  }
+
+  .info-content {
+    font-size: 11px;
+
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  /* -----------------------------------------------------
+       STATISTIK
+    ----------------------------------------------------- */
+
+  .statistics {
+    padding: 60px 0;
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .stat-card {
+    padding: 28px 20px;
+  }
+
+  .stat-card h2 {
+    font-size: 34px;
+  }
+
+  /* -----------------------------------------------------
+       WHY US
+    ----------------------------------------------------- */
+
+  .why-us {
+    padding: 70px 0;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .why-card {
+    padding: 30px 22px;
+  }
+
+  /* -----------------------------------------------------
+       SAMBUTAN
+    ----------------------------------------------------- */
+
+  .sambutan-wrapper {
+    gap: 35px;
+  }
+
+  .sambutan-image img {
+    width: 210px;
+  }
+
+  .sambutan-image h3 {
+    font-size: 18px;
+
+    margin-top: 20px;
+  }
+
+  .sambutan-content h3 {
+    font-size: 21px;
+  }
+
+  .sambutan-content p {
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    text-align: left;
+  }
+
+  /* -----------------------------------------------------
+       SEJARAH
+    ----------------------------------------------------- */
+
+  .sejarah-wrapper {
+    gap: 35px;
+  }
+
+  .sejarah-content h3 {
+    font-size: 21px;
+  }
+
+  .sejarah-content p {
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    text-align: left;
+  }
+
+  /* -----------------------------------------------------
+       VISI MISI
+    ----------------------------------------------------- */
+
+  .visi-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .visi-card {
+    padding: 25px 20px;
+  }
+
+  .visi-card h3 {
+    font-size: 20px;
+  }
+
+  .visi-card p,
+  .visi-card ul li {
+    font-size: 13px;
+  }
+
+  /* -----------------------------------------------------
+       STRUKTUR
+    ----------------------------------------------------- */
+
+  .struktur-card {
+    padding: 10px;
+  }
+
+  .struktur-card img {
+    width: 100%;
+
+    height: auto;
+  }
+
+  /* -----------------------------------------------------
+       FASILITAS
+    ----------------------------------------------------- */
+
+  .facility-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .facility-card {
+    padding: 30px 22px;
+  }
+
+  /* -----------------------------------------------------
+       LIGHTBOX
+    ----------------------------------------------------- */
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox img {
+    max-width: 100%;
+
+    max-height: 82vh;
+  }
+
+  .close-lightbox {
+    top: 12px;
+    right: 12px;
+
+    width: 40px;
+    height: 40px;
+
+    font-size: 25px;
+  }
+
+  /* -----------------------------------------------------
+       FOOTER
+    ----------------------------------------------------- */
+
+  .footer {
+    padding-top: 55px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+
+    gap: 35px;
+
+    padding-bottom: 40px;
+  }
+
+  .footer-bottom {
+    padding: 18px 0;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
+
+    line-height: 1.7;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+   400px ke bawah
+   ========================================================= */
+
+@media (max-width: 400px) {
+  .logo-text h2 {
+    font-size: 14px;
+  }
+
+  .logo-text span {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .section-title h2 {
+    font-size: 25px;
+  }
+
+  .sambutan-image img {
+    width: 190px;
+  }
+
+  .visi-card {
+    padding: 22px 17px;
+  }
+
+  .visi-card ul li {
+    padding-left: 27px;
+  }
+
+  .facility-card {
+    padding: 25px 18px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+
+    scroll-behavior: auto !important;
+  }
+}
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+.menu-toggle {
+  display: none;
+
+  border: none;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  font-size: 25px;
+
+  cursor: pointer;
+
+  padding: 8px;
+
+  z-index: 1001;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+  }
+
+  /* TOMBOL HAMBURGER */
+
+  .menu-toggle {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* MENU */
+
+  .nav-menu {
+    position: absolute;
+
+    top: calc(100% + 10px);
+
+    left: 0;
+    right: 0;
+
+    display: none;
+
+    flex-direction: column;
+
+    gap: 0;
+
+    padding: 15px;
+
+    background: #0b1f3a;
+
+    border-radius: 12px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+    z-index: 1000;
+  }
+
+  /* MENU AKTIF */
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  /* ITEM MENU */
+
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-menu li a {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    width: 100%;
+
+    padding: 13px 10px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+  }
+
+  /* DROPDOWN */
+
+  .nav-menu .dropdown-menu {
+    position: static;
+
+    display: none;
+
+    width: 100%;
+
+    padding: 5px 0;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    box-shadow: none;
+
+    border-radius: 8px;
+  }
+
+  /* DROPDOWN AKTIF */
+
+  .nav-menu .dropdown.active .dropdown-menu {
+    display: block;
+  }
+
+  .nav-menu .dropdown-menu li a {
+    padding-left: 25px;
+
+    font-size: 13px;
+  }
+
+  /* TOMBOL BROSUR */
+
+  .nav-button {
+    margin-top: 10px;
+  }
+
+  .nav-button .btn-download {
+    justify-content: center;
+
+    background: #5c4808;
+
+    color: #f1f2f3 !important;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+  }
+}
+
+/* =========================================================
+   FINAL MOBILE NAVIGATION FIX
+   ========================================================= */
+
+@media (max-width: 850px) {
+  .navbar {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex: 0 0 auto;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .nav-wrapper {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    width: auto;
+    display: block;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.16);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition:
+      opacity 0.25s ease,
+      visibility 0.25s ease,
+      transform 0.25s ease;
+    z-index: 1000;
+  }
+
+  .nav-wrapper.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-menu {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-menu > li {
+    width: 100%;
+  }
+
+  .nav-menu > li > a {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 10px;
+    color: #0f172a;
+    border-radius: 8px;
+  }
+
+  .nav-menu > li > a:hover,
+  .nav-menu > li > a.active {
+    background: #f1f5f9;
+  }
+
+  .nav-menu .dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    margin: 0;
+    padding: 5px 0;
+    background: #f8fafc;
+    border: 0;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .nav-menu .dropdown.active > .dropdown-menu {
+    display: block;
+  }
+
+  .nav-menu .dropdown-menu li a {
+    padding: 11px 20px;
+    color: #334155;
+  }
+
+  .nav-button {
+    margin-top: 10px;
+  }
+
+  .nav-button .btn-download {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 851px) {
+  .nav-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+}
+.nav-button .btn-download {
+  width: 100%;
+  justify-content: center;
+
+  background: #ffd43b;
+  color: #14532d !important;
+
+  border-radius: 8px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.nav-button .btn-download:hover {
+  background: #ffe66d;
+  color: #14532d !important;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
