@@ -382,7 +382,7 @@ ol {
 
   background:
     linear-gradient(135deg, rgba(10, 91, 55, 0.9), rgba(25, 135, 84, 0.65)),
-    url("../img/hero.jpg") center / cover no-repeat;
+    url("../img/hero.jpeg") center / cover no-repeat;
 
   overflow: hidden;
 }
@@ -2280,5 +2280,282 @@ button:focus-visible {
 
   .hero-buttons {
     justify-content: center;
+  }
+}
+/* =========================================================
+   PERBAIKAN MOBILE MENU / HAMBURGER
+   MI MATHLA'UL ANWAR CIBEDIL
+   ========================================================= */
+
+@media (max-width: 850px) {
+  /* Tombol hamburger */
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0;
+
+    background: var(--primary);
+    color: var(--white);
+
+    border: 2px solid var(--secondary);
+    border-radius: var(--radius-sm);
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(2, 129, 55, 0.12);
+
+    transition:
+      background 0.3s ease,
+      color 0.3s ease,
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  /* Ikon hamburger */
+  .menu-toggle i {
+    color: var(--white);
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  /* Saat disentuh */
+  .menu-toggle:hover,
+  .menu-toggle:focus {
+    background: var(--primary-dark);
+    color: var(--secondary);
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.18);
+
+    outline: none;
+  }
+
+  .menu-toggle:hover i,
+  .menu-toggle:focus i {
+    color: var(--secondary);
+  }
+
+  /* Menu mobile */
+  .nav-wrapper {
+    z-index: 1001;
+  }
+
+  /* Pastikan menu terbuka berada di atas hero */
+  .nav-wrapper.active {
+    z-index: 1002;
+  }
+}
+/* =========================================================
+   HERO / DASHBOARD
+   FOTO TRANSPARAN
+   ========================================================= */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #011229;
+}
+
+/* FOTO DASHBOARD */
+.hero-background {
+  position: absolute;
+  inset: 0;
+
+  z-index: -2;
+
+  background-image: url("../img/pavicon.jpeg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  /* Membuat foto lebih transparan */
+  opacity: 0.38;
+
+  /* Sedikit memperhalus foto */
+  transform: scale(1.03);
+
+  pointer-events: none;
+}
+
+/* OVERLAY WARNA */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(11, 31, 58, 0.71) 0%,
+    rgba(11, 31, 58, 0.68) 45%,
+    rgba(25, 135, 84, 0.72) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* KONTEN HERO TETAP DI DEPAN */
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+}
+
+/* =========================================================
+   HERO MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .hero-background {
+    opacity: 0.32;
+
+    background-position: center center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(91, 121, 97, 0.72) 0%,
+      rgba(11, 31, 58, 0.68) 50%,
+      rgba(25, 135, 84, 0.72) 100%
+    );
+  }
+}
+/* =========================================================
+   FINAL FIX - HAMBURGER MOBILE
+   MI MATHLA'UL ANWAR CIBEDIL
+   ========================================================= */
+
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    position: relative;
+
+    width: 42px !important;
+    height: 42px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: #010d1a !important;
+    color: #ffffff !important;
+
+    border: 2px solid #049742 !important;
+    border-radius: 8px !important;
+
+    cursor: pointer;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    box-shadow: 0 4px 12px rgba(243, 243, 243, 0.15);
+
+    transition:
+      background 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.2s ease;
+  }
+
+  /* -----------------------------------------------------
+       HILANGKAN ICON FONT AWESOME LAMA
+       ----------------------------------------------------- */
+
+  .menu-toggle i {
+    display: none !important;
+  }
+
+  /* -----------------------------------------------------
+       BUAT ICON HAMBURGER DENGAN CSS
+       ----------------------------------------------------- */
+
+  .menu-toggle::before {
+    content: "";
+
+    display: block;
+
+    width: 20px;
+    height: 2px;
+
+    background: #ffffff;
+
+    border-radius: 10px;
+
+    box-shadow:
+      0 -6px 0 #ffffff,
+      0 6px 0 #ffffff;
+
+    transition:
+      transform 0.3s ease,
+      background 0.3s ease;
+  }
+
+  /* -----------------------------------------------------
+       HOVER
+       ----------------------------------------------------- */
+
+  .menu-toggle:hover {
+    background: #198754 !important;
+    border-color: #d4af37 !important;
+
+    transform: translateY(-1px);
+  }
+
+  .menu-toggle:hover::before {
+    background: #ffffff;
+
+    box-shadow:
+      0 -6px 0 #ffffff,
+      0 6px 0 #ffffff;
+  }
+
+  /* -----------------------------------------------------
+       FOCUS
+       ----------------------------------------------------- */
+
+  .menu-toggle:focus {
+    outline: none !important;
+
+    box-shadow:
+      0 0 0 3px rgba(231, 231, 231, 0.25),
+      0 4px 12px rgba(238, 236, 236, 0.15);
+  }
+
+  /* -----------------------------------------------------
+       SAAT MENU AKTIF
+       ----------------------------------------------------- */
+
+  .menu-toggle.active {
+    background: #198754 !important;
+    border-color: #d4af37 !important;
+  }
+
+  /* -----------------------------------------------------
+       MENU MOBILE
+       ----------------------------------------------------- */
+
+  .nav-wrapper {
+    z-index: 1001;
+  }
+
+  .nav-wrapper.active {
+    z-index: 1002;
   }
 }
